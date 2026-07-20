@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Daisy Shepard - Personal EMR</title>
+  <style>
+
+:root{--primary:#6d5dfc;--primary-dark:#4b3fd6;--accent:#f4b4c6;--background:#f6f4fb;--surface:#ffffff;--text:#1f2430;--muted:#6b7280;--border:#e6e1f2;--danger:#c2415d;--shadow:0 18px 50px rgba(69,56,120,.12);--radius:18px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at top left,color-mix(in srgb,var(--accent) 28%,transparent),transparent 30%),radial-gradient(circle at top right,color-mix(in srgb,var(--primary) 16%,transparent),transparent 24%),var(--background);color:var(--text);min-height:100vh}button,input,textarea,select{font:inherit}.topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 4%;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid color-mix(in srgb,var(--border) 75%,transparent)}.brand{display:flex;align-items:center;gap:14px}.logo{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--accent));color:white;font-size:24px;font-weight:800;box-shadow:0 10px 24px color-mix(in srgb,var(--primary) 30%,transparent)}.topbar h1{margin:0;font-size:clamp(1.35rem,2.8vw,2.1rem)}.topbar p{margin:4px 0 0;color:var(--muted)}.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.actions select,.actions button,.theme-toggle{border:1px solid var(--border);border-radius:12px;padding:10px 13px;background:var(--surface);color:var(--text);cursor:pointer}.actions button:hover,.theme-toggle:hover{transform:translateY(-1px)}.actions .primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;border-color:transparent}.actions .danger{color:var(--danger)}.notice{width:min(1180px,92%);margin:22px auto 0;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--accent) 24%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 40%,var(--border));box-shadow:0 8px 24px rgba(0,0,0,.04)}.layout{width:min(1180px,92%);margin:20px auto 40px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:22px}.sidebar{position:sticky;top:104px;align-self:start;background:color-mix(in srgb,var(--surface) 96%,transparent);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}.profile-card{padding:14px;border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 14%,var(--surface)),color-mix(in srgb,var(--accent) 18%,var(--surface)));margin-bottom:14px}.profile-card h3{margin:0 0 4px}.profile-card p{margin:0;color:var(--muted);font-size:.92rem}.tabs{display:flex;flex-direction:column;gap:8px}.tab{width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:12px 13px;border-radius:12px;cursor:pointer}.tab:hover{background:color-mix(in srgb,var(--primary) 8%,var(--surface))}.tab.active{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;box-shadow:0 10px 20px color-mix(in srgb,var(--primary) 24%,transparent)}.content{min-width:0}.panel{display:none;background:color-mix(in srgb,var(--surface) 97%,transparent);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}.panel.active{display:block;animation:fade .22s ease}@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}.panel h2{margin:0 0 6px;font-size:1.45rem}.section-subtitle{margin:0 0 20px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:flex;flex-direction:column;gap:8px;font-weight:700;margin-bottom:15px}label span{font-size:.92rem}.wide{grid-column:1/-1}input,textarea,select{width:100%;border:1px solid var(--border);border-radius:13px;padding:12px 13px;color:var(--text);background:color-mix(in srgb,var(--surface) 96%,var(--background));transition:.18s ease}textarea{min-height:120px;resize:vertical;line-height:1.5}input:focus,textarea:focus,select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px color-mix(in srgb,var(--primary) 14%,transparent);background:var(--surface)}.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:15px;margin-bottom:18px}table{width:100%;border-collapse:collapse;min-width:850px}th,td{padding:11px;border-bottom:1px solid var(--border);text-align:left}th{background:color-mix(in srgb,var(--primary) 9%,var(--surface));color:var(--primary-dark)}tr:last-child td{border-bottom:0}.warning{padding:14px;border-radius:13px;background:#fff7e8;border:1px solid #f5d49d;color:#7a5414}#status{min-height:26px;margin-top:14px;color:var(--primary-dark);font-weight:800}footer{text-align:center;color:var(--muted);padding:0 20px 32px}.customizer{position:fixed;right:20px;bottom:20px;z-index:30;width:min(320px,calc(100vw - 40px));background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px;box-shadow:var(--shadow);display:none}.customizer.open{display:block}.customizer h3{margin:0 0 12px}.color-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.color-item{display:flex;flex-direction:column;gap:6px;font-size:.85rem;font-weight:700}.color-item input{height:42px;padding:4px}.customizer-actions{display:flex;gap:8px;margin-top:14px}.customizer-actions button{flex:1;border:1px solid var(--border);border-radius:11px;padding:10px;background:var(--surface);color:var(--text);cursor:pointer}.floating-theme{position:fixed;right:20px;bottom:20px;z-index:31;width:54px;height:54px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--primary),var(--accent));color:white;font-size:22px;cursor:pointer;box-shadow:0 12px 28px color-mix(in srgb,var(--primary) 34%,transparent)}.customizer.open + .floating-theme{display:none}body.dark{--background:#15141c;--surface:#211f2b;--text:#f7f4ff;--muted:#b7afc8;--border:#373246;--shadow:0 18px 50px rgba(0,0,0,.3)}body.dark .warning{background:#3a2f1e;border-color:#6a542e;color:#ffe2a8}@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static}.tabs{flex-direction:row;overflow:auto}.tab{width:auto;white-space:nowrap}}@media(max-width:700px){.topbar{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.panel{padding:18px}}@media print{.actions,.sidebar,.notice,#status,.floating-theme,.customizer{display:none!important}body{background:white;color:black}.topbar{position:static;background:white;border:0;padding:10px 0}.layout{display:block;width:100%;margin:0}.panel{display:block!important;box-shadow:none;border:0;page-break-inside:avoid}input,textarea{border:0;background:white;color:black;padding:2px}}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">M</div><div><h1 data-i18n="title">Personal Electronic Medical Record</h1><p data-i18n="subtitle">Mary Daisy Shepard</p></div></div>
+  <div class="actions">
+    <label for="language" data-i18n="language">Language</label>
+    <select id="language">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="zh">中文</option>
+      <option value="ko">한국어</option>
+      <option value="ja">日本語</option>
+    </select>
+    <button id="saveBtn" class="primary" data-i18n="save">Save</button>
+    <button id="printBtn" data-i18n="print">Print / PDF</button>
+    <button id="darkModeBtn" class="theme-toggle">Dark Mode</button><button id="resetBtn" class="danger" data-i18n="reset">Reset</button>
+  </div>
+</header>
+
+<div class="notice">
+  <strong data-i18n="privacyTitle">Privacy notice:</strong>
+  <span data-i18n="privacyText">This personal record is stored only in this browser. It is not a certified hospital EMR and should not replace professional medical advice.</span>
+</div>
+
+<main class="layout"><aside class="sidebar"><div class="profile-card"><h3>Mary Daisy Shepard</h3><p>Personal medical record</p></div><nav class="tabs">
+    <button class="tab active" data-target="patient" data-i18n="patientInfo">Patient Information</button>
+    <button class="tab" data-target="history" data-i18n="medicalHistory">Medical History</button>
+    <button class="tab" data-target="medications" data-i18n="medications">Medications & Allergies</button>
+    <button class="tab" data-target="family" data-i18n="familyHistory">Family History</button>
+    <button class="tab" data-target="social" data-i18n="socialHistory">Social History</button>
+    <button class="tab" data-target="notes" data-i18n="clinicalNotes">Clinical Notes</button>
+  </nav></aside><div class="content"><form id="emrForm">
+    <section id="patient" class="panel active">
+      <h2 data-i18n="patientInfo">Patient Information</h2><p class="section-subtitle">Core identity and contact details</p>
+      <div class="grid">
+        <label><span data-i18n="patientName">Patient Name</span><input name="patientName" value="Mary Daisy Shepard"></label>
+        <label><span data-i18n="dob">Date of Birth</span><input name="dob" value="May 15, 2009 at 11:21 PM"></label>
+        <label><span data-i18n="age">Age</span><input name="age" value="17"></label>
+        <label><span data-i18n="sex">Sex</span><input name="sex" value="Female"></label>
+        <label><span data-i18n="gender">Gender Identity</span><input name="gender" value="Female"></label>
+        <label><span data-i18n="pronouns">Pronouns</span><input name="pronouns" value="She/Her"></label>
+        <label><span data-i18n="phone">Phone</span><input name="phone" value="+81 70 1492 6335"></label>
+        <label><span data-i18n="emergencyContact">Emergency Contact</span><input name="emergencyContact" value="+81 80 4719 6333"></label>
+        <label class="wide"><span data-i18n="address">Address</span><input name="address" value="PSC 473 Box 5269, FPO AP, USA"></label>
+        <label><span data-i18n="insurance">Insurance</span><input name="insurance" value="TRICARE"></label>
+      </div>
+    </section>
+
+    <section id="history" class="panel">
+      <h2 data-i18n="medicalHistory">Medical History</h2><p class="section-subtitle">Conditions, procedures, and immunizations</p>
+      <label>
+        <span data-i18n="pastMedicalHistory">Past Medical History</span>
+        <textarea name="pastMedicalHistory">Anxiety
+Depression
+Polycystic ovary syndrome (PCOS)
+Attention-deficit/hyperactivity disorder (ADHD)
+Temporomandibular joint disorder (TMJ)
+History of increased blood pressure</textarea>
+      </label>
+      <label>
+        <span data-i18n="pastSurgicalHistory">Past Surgical History</span>
+        <textarea name="pastSurgicalHistory">Wisdom tooth extraction — lower two teeth
+Appendectomy
+Ear surgery</textarea>
+      </label>
+      <label>
+        <span data-i18n="immunizations">Immunizations</span>
+        <textarea name="immunizations">Influenza
+COVID-19
+Tetanus</textarea>
+      </label>
+    </section>
+
+    <section id="medications" class="panel">
+      <h2 data-i18n="medications">Medications & Allergies</h2><p class="section-subtitle">Current medicines and known reactions</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="medication">Medication</th>
+              <th data-i18n="dose">Dose</th>
+              <th data-i18n="frequency">Frequency</th>
+              <th data-i18n="reason">Reason / Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input name="med1" value="Metformin"></td>
+              <td><input name="dose1" value="1500 mg"></td>
+              <td><input name="freq1" value="Once daily"></td>
+              <td><input name="reason1" value="For insulin resistance"></td>
+            </tr>
+            <tr>
+              <td><input name="med2" value="Cetirizine"></td>
+              <td><input name="dose2" value="10 mg"></td>
+              <td><input name="freq2" value="Once daily"></td>
+              <td><input name="reason2" value="Allergy control"></td>
+            </tr>
+            <tr>
+              <td><input name="med3" value="Glycopyrrolate"></td>
+              <td><input name="dose3" value="30 mg total daily — verify dose with prescriber"></td>
+              <td><input name="freq3" value="15 mg morning and 15 mg evening — verify"></td>
+              <td><input name="reason3" value="Prevention of excessive sweating"></td>
+            </tr>
+            <tr>
+              <td><input name="med4" value="Anti-nausea medication — exact name not provided"></td>
+              <td><input name="dose4" value="10 mg"></td>
+              <td><input name="freq4" value="As needed"></td>
+              <td><input name="reason4" value="For nausea associated with PCOS or menstrual-cycle symptoms"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <label>
+        <span data-i18n="allergies">Allergies</span>
+        <textarea name="allergies">Mold
+Fungi
+Avocado
+Pollen
+Grass</textarea>
+      </label>
+      <p class="warning" data-i18n="medWarning">Medication names and doses should be confirmed against prescription labels or a clinician’s medication list, especially glycopyrrolate and the unnamed anti-nausea medication.</p>
+    </section>
+
+    <section id="family" class="panel">
+      <h2 data-i18n="familyHistory">Family History</h2><p class="section-subtitle">Relevant conditions reported in relatives</p>
+      <div class="grid">
+        <label class="wide"><span data-i18n="mother">Mother</span><textarea name="mother">Bipolar disorder. Additional history not well known.</textarea></label>
+        <label class="wide"><span data-i18n="father">Father</span><textarea name="father">Medical history unknown.</textarea></label>
+        <label class="wide"><span data-i18n="siblings">Siblings</span><textarea name="siblings">Depression
+ADHD
+Autism
+High metabolism
+Anorexia</textarea></label>
+        <label class="wide"><span data-i18n="grandparents">Grandparents</span><textarea name="grandparents">Diabetes
+High blood pressure
+Enlarged heart / cardiomegaly</textarea></label>
+        <label class="wide"><span data-i18n="cancerHistory">Family Cancer History</span><textarea name="cancerHistory">Uterine cancer
+Ovarian cancer
+Colon cancer
+Thyroid cancer
+Lung cancer</textarea></label>
+      </div>
+    </section>
+
+    <section id="social" class="panel">
+      <h2 data-i18n="socialHistory">Social History</h2><p class="section-subtitle">Education, location, and lifestyle information</p>
+      <div class="grid">
+        <label><span data-i18n="occupation">Occupation / Role</span><input name="occupation" value="High school student"></label>
+        <label><span data-i18n="school">School</span><input name="school" value="Nile C. Kinnick High School"></label>
+        <label><span data-i18n="location">Location</span><input name="location" value="Yokosuka, Japan"></label>
+        <label class="wide"><span data-i18n="socialNotes">Additional Social History</span><textarea name="socialNotes" placeholder="Smoking, alcohol, exercise, diet, living situation, and other relevant information"></textarea></label>
+      </div>
+    </section>
+
+    <section id="notes" class="panel">
+      <h2 data-i18n="clinicalNotes">Clinical Notes</h2><p class="section-subtitle">Space for ongoing updates and medical follow-up</p>
+      <div class="grid">
+        <label class="wide"><span data-i18n="currentConcerns">Current Concerns</span><textarea name="currentConcerns"></textarea></label>
+        <label class="wide"><span data-i18n="vitals">Recent Vitals</span><textarea name="vitals" placeholder="Blood pressure, heart rate, temperature, weight, height, oxygen saturation"></textarea></label>
+        <label class="wide"><span data-i18n="labs">Recent Laboratory Results</span><textarea name="labs"></textarea></label>
+        <label class="wide"><span data-i18n="providerNotes">Provider Notes / Follow-up</span><textarea name="providerNotes"></textarea></label>
+      </div>
+    </section>
+  </form>
+
+  <div id="status" role="status"></div></div></main>
+
+<div id="customizer" class="customizer"><h3>Customize Colors</h3><div class="color-grid"><label class="color-item">Primary<input type="color" id="primaryColor" value="#6d5dfc"></label><label class="color-item">Accent<input type="color" id="accentColor" value="#f4b4c6"></label><label class="color-item">Background<input type="color" id="backgroundColor" value="#f6f4fb"></label><label class="color-item">Surface<input type="color" id="surfaceColor" value="#ffffff"></label></div><div class="customizer-actions"><button id="applyThemeBtn">Apply</button><button id="resetThemeBtn">Reset Colors</button><button id="closeThemeBtn">Close</button></div></div><button id="themeFab" class="floating-theme" title="Customize colors">🎨</button><footer data-i18n="footer">Personal health organizer. In an emergency, contact local emergency services and provide a verified medication list.</footer>
+<script>
+
+const translations = {"en": {"title": "Personal Electronic Medical Record", "subtitle": "Mary Daisy Shepard", "language": "Language", "save": "Save", "print": "Print / PDF", "reset": "Reset", "privacyTitle": "Privacy notice:", "privacyText": "This personal record is stored only in this browser. It is not a certified hospital EMR and should not replace professional medical advice.", "patientInfo": "Patient Information", "medicalHistory": "Medical History", "medications": "Medications & Allergies", "familyHistory": "Family History", "socialHistory": "Social History", "clinicalNotes": "Clinical Notes", "patientName": "Patient Name", "dob": "Date of Birth", "age": "Age", "sex": "Sex", "gender": "Gender Identity", "pronouns": "Pronouns", "phone": "Phone", "emergencyContact": "Emergency Contact", "address": "Address", "insurance": "Insurance", "pastMedicalHistory": "Past Medical History", "pastSurgicalHistory": "Past Surgical History", "immunizations": "Immunizations", "medication": "Medication", "dose": "Dose", "frequency": "Frequency", "reason": "Reason / Notes", "allergies": "Allergies", "medWarning": "Medication names and doses should be confirmed against prescription labels or a clinician’s medication list, especially glycopyrrolate and the unnamed anti-nausea medication.", "mother": "Mother", "father": "Father", "siblings": "Siblings", "grandparents": "Grandparents", "cancerHistory": "Family Cancer History", "occupation": "Occupation / Role", "school": "School", "location": "Location", "socialNotes": "Additional Social History", "currentConcerns": "Current Concerns", "vitals": "Recent Vitals", "labs": "Recent Laboratory Results", "providerNotes": "Provider Notes / Follow-up", "footer": "Personal health organizer. In an emergency, contact local emergency services and provide a verified medication list.", "saved": "Record saved in this browser.", "resetDone": "Record restored to the original information."}, "es": {"title": "Historia Clínica Electrónica Personal", "subtitle": "Mary Daisy Shepard", "language": "Idioma", "save": "Guardar", "print": "Imprimir / PDF", "reset": "Restablecer", "privacyTitle": "Aviso de privacidad:", "privacyText": "Este registro personal se almacena solo en este navegador. No es un EMR hospitalario certificado ni sustituye el consejo médico profesional.", "patientInfo": "Información del paciente", "medicalHistory": "Antecedentes médicos", "medications": "Medicamentos y alergias", "familyHistory": "Antecedentes familiares", "socialHistory": "Historia social", "clinicalNotes": "Notas clínicas", "patientName": "Nombre del paciente", "dob": "Fecha de nacimiento", "age": "Edad", "sex": "Sexo", "gender": "Identidad de género", "pronouns": "Pronombres", "phone": "Teléfono", "emergencyContact": "Contacto de emergencia", "address": "Dirección", "insurance": "Seguro", "pastMedicalHistory": "Antecedentes médicos personales", "pastSurgicalHistory": "Antecedentes quirúrgicos", "immunizations": "Vacunas", "medication": "Medicamento", "dose": "Dosis", "frequency": "Frecuencia", "reason": "Motivo / notas", "allergies": "Alergias", "medWarning": "Confirme los nombres y las dosis con las etiquetas de las recetas o con un profesional, especialmente la glicopirrolato y el medicamento contra las náuseas sin nombre.", "mother": "Madre", "father": "Padre", "siblings": "Hermanos", "grandparents": "Abuelos", "cancerHistory": "Antecedentes familiares de cáncer", "occupation": "Ocupación / función", "school": "Escuela", "location": "Ubicación", "socialNotes": "Historia social adicional", "currentConcerns": "Problemas actuales", "vitals": "Signos vitales recientes", "labs": "Resultados de laboratorio recientes", "providerNotes": "Notas del profesional / seguimiento", "footer": "Organizador personal de salud. En una emergencia, contacte a los servicios locales y proporcione una lista verificada de medicamentos.", "saved": "Registro guardado en este navegador.", "resetDone": "Registro restaurado a la información original."}, "fr": {"title": "Dossier Médical Électronique Personnel", "subtitle": "Mary Daisy Shepard", "language": "Langue", "save": "Enregistrer", "print": "Imprimer / PDF", "reset": "Réinitialiser", "privacyTitle": "Avis de confidentialité :", "privacyText": "Ce dossier personnel est stocké uniquement dans ce navigateur. Il ne s’agit pas d’un DME hospitalier certifié et il ne remplace pas un avis médical professionnel.", "patientInfo": "Informations sur la patiente", "medicalHistory": "Antécédents médicaux", "medications": "Médicaments et allergies", "familyHistory": "Antécédents familiaux", "socialHistory": "Histoire sociale", "clinicalNotes": "Notes cliniques", "patientName": "Nom de la patiente", "dob": "Date de naissance", "age": "Âge", "sex": "Sexe", "gender": "Identité de genre", "pronouns": "Pronoms", "phone": "Téléphone", "emergencyContact": "Contact d’urgence", "address": "Adresse", "insurance": "Assurance", "pastMedicalHistory": "Antécédents médicaux personnels", "pastSurgicalHistory": "Antécédents chirurgicaux", "immunizations": "Vaccinations", "medication": "Médicament", "dose": "Dose", "frequency": "Fréquence", "reason": "Motif / notes", "allergies": "Allergies", "medWarning": "Confirmez les noms et doses avec les ordonnances ou un professionnel, en particulier le glycopyrrolate et le médicament anti-nauséeux non identifié.", "mother": "Mère", "father": "Père", "siblings": "Frères et sœurs", "grandparents": "Grands-parents", "cancerHistory": "Antécédents familiaux de cancer", "occupation": "Occupation / rôle", "school": "École", "location": "Lieu", "socialNotes": "Autres informations sociales", "currentConcerns": "Préoccupations actuelles", "vitals": "Constantes récentes", "labs": "Résultats de laboratoire récents", "providerNotes": "Notes du professionnel / suivi", "footer": "Organisateur de santé personnel. En cas d’urgence, contactez les services locaux et fournissez une liste vérifiée des médicaments.", "saved": "Dossier enregistré dans ce navigateur.", "resetDone": "Dossier restauré avec les informations d’origine."}, "de": {"title": "Persönliche Elektronische Patientenakte", "subtitle": "Mary Daisy Shepard", "language": "Sprache", "save": "Speichern", "print": "Drucken / PDF", "reset": "Zurücksetzen", "privacyTitle": "Datenschutzhinweis:", "privacyText": "Diese persönliche Akte wird nur in diesem Browser gespeichert. Sie ist kein zertifiziertes Krankenhaus-EMR und ersetzt keine professionelle medizinische Beratung.", "patientInfo": "Patienteninformationen", "medicalHistory": "Krankengeschichte", "medications": "Medikamente und Allergien", "familyHistory": "Familienanamnese", "socialHistory": "Sozialanamnese", "clinicalNotes": "Klinische Notizen", "patientName": "Name", "dob": "Geburtsdatum", "age": "Alter", "sex": "Geschlecht", "gender": "Geschlechtsidentität", "pronouns": "Pronomen", "phone": "Telefon", "emergencyContact": "Notfallkontakt", "address": "Adresse", "insurance": "Versicherung", "pastMedicalHistory": "Frühere Erkrankungen", "pastSurgicalHistory": "Frühere Operationen", "immunizations": "Impfungen", "medication": "Medikament", "dose": "Dosis", "frequency": "Häufigkeit", "reason": "Grund / Notizen", "allergies": "Allergien", "medWarning": "Medikamentennamen und Dosierungen sollten anhand der Rezeptetiketten oder einer ärztlichen Liste bestätigt werden, besonders Glycopyrrolat und das nicht benannte Mittel gegen Übelkeit.", "mother": "Mutter", "father": "Vater", "siblings": "Geschwister", "grandparents": "Großeltern", "cancerHistory": "Krebserkrankungen in der Familie", "occupation": "Tätigkeit / Rolle", "school": "Schule", "location": "Ort", "socialNotes": "Weitere Sozialanamnese", "currentConcerns": "Aktuelle Beschwerden", "vitals": "Aktuelle Vitalwerte", "labs": "Aktuelle Laborwerte", "providerNotes": "Ärztliche Notizen / Nachsorge", "footer": "Persönlicher Gesundheitsorganisator. Im Notfall örtliche Rettungsdienste kontaktieren und eine geprüfte Medikamentenliste vorlegen.", "saved": "Akte in diesem Browser gespeichert.", "resetDone": "Akte auf die ursprünglichen Angaben zurückgesetzt."}, "zh": {"title": "个人电子病历", "subtitle": "Mary Daisy Shepard", "language": "语言", "save": "保存", "print": "打印 / PDF", "reset": "重置", "privacyTitle": "隐私提示：", "privacyText": "此个人记录仅保存在当前浏览器中。它不是经过认证的医院电子病历系统，也不能替代专业医疗建议。", "patientInfo": "患者信息", "medicalHistory": "病史", "medications": "药物与过敏", "familyHistory": "家族史", "socialHistory": "社会史", "clinicalNotes": "临床记录", "patientName": "患者姓名", "dob": "出生日期", "age": "年龄", "sex": "生理性别", "gender": "性别认同", "pronouns": "代词", "phone": "电话", "emergencyContact": "紧急联系人", "address": "地址", "insurance": "保险", "pastMedicalHistory": "既往病史", "pastSurgicalHistory": "既往手术史", "immunizations": "免疫接种", "medication": "药物", "dose": "剂量", "frequency": "频率", "reason": "原因 / 备注", "allergies": "过敏", "medWarning": "应根据处方标签或医生的药物清单确认药名和剂量，尤其是格隆溴铵及未提供名称的止吐药。", "mother": "母亲", "father": "父亲", "siblings": "兄弟姐妹", "grandparents": "祖父母 / 外祖父母", "cancerHistory": "家族癌症史", "occupation": "职业 / 身份", "school": "学校", "location": "所在地", "socialNotes": "其他社会史", "currentConcerns": "当前问题", "vitals": "近期生命体征", "labs": "近期化验结果", "providerNotes": "医生记录 / 随访", "footer": "个人健康资料整理工具。紧急情况下请联系当地急救服务，并提供经过核实的药物清单。", "saved": "记录已保存在此浏览器中。", "resetDone": "记录已恢复为原始信息。"}, "ko": {"title": "개인 전자 의무 기록", "subtitle": "Mary Daisy Shepard", "language": "언어", "save": "저장", "print": "인쇄 / PDF", "reset": "초기화", "privacyTitle": "개인정보 안내:", "privacyText": "이 개인 기록은 현재 브라우저에만 저장됩니다. 인증된 병원 EMR이 아니며 전문적인 의료 조언을 대신하지 않습니다.", "patientInfo": "환자 정보", "medicalHistory": "병력", "medications": "약물 및 알레르기", "familyHistory": "가족력", "socialHistory": "사회력", "clinicalNotes": "임상 기록", "patientName": "환자 이름", "dob": "생년월일", "age": "나이", "sex": "성별", "gender": "성 정체성", "pronouns": "대명사", "phone": "전화", "emergencyContact": "비상 연락처", "address": "주소", "insurance": "보험", "pastMedicalHistory": "과거 병력", "pastSurgicalHistory": "과거 수술력", "immunizations": "예방접종", "medication": "약물", "dose": "용량", "frequency": "복용 빈도", "reason": "이유 / 메모", "allergies": "알레르기", "medWarning": "처방 라벨이나 의료진의 약물 목록을 통해 약 이름과 용량을 확인해야 합니다. 특히 글리코피롤레이트와 이름이 제공되지 않은 항구토제를 확인하십시오.", "mother": "어머니", "father": "아버지", "siblings": "형제자매", "grandparents": "조부모", "cancerHistory": "가족 암 병력", "occupation": "직업 / 역할", "school": "학교", "location": "위치", "socialNotes": "추가 사회력", "currentConcerns": "현재 문제", "vitals": "최근 활력징후", "labs": "최근 검사 결과", "providerNotes": "의료진 기록 / 추적관찰", "footer": "개인 건강 정리 도구입니다. 응급 상황에서는 지역 응급 서비스에 연락하고 확인된 약물 목록을 제공하십시오.", "saved": "기록이 이 브라우저에 저장되었습니다.", "resetDone": "기록이 원래 정보로 복원되었습니다."}, "ja": {"title": "個人電子カルテ", "subtitle": "Mary Daisy Shepard", "language": "言語", "save": "保存", "print": "印刷 / PDF", "reset": "リセット", "privacyTitle": "プライバシー通知：", "privacyText": "この個人記録は現在のブラウザ内にのみ保存されます。認定された病院用EMRではなく、専門的な医療助言の代わりにはなりません。", "patientInfo": "患者情報", "medicalHistory": "病歴", "medications": "薬剤とアレルギー", "familyHistory": "家族歴", "socialHistory": "社会歴", "clinicalNotes": "臨床記録", "patientName": "患者氏名", "dob": "生年月日", "age": "年齢", "sex": "性別", "gender": "性自認", "pronouns": "代名詞", "phone": "電話番号", "emergencyContact": "緊急連絡先", "address": "住所", "insurance": "保険", "pastMedicalHistory": "既往歴", "pastSurgicalHistory": "手術歴", "immunizations": "予防接種", "medication": "薬剤", "dose": "用量", "frequency": "頻度", "reason": "目的 / 備考", "allergies": "アレルギー", "medWarning": "薬剤名と用量は処方ラベルまたは医療者の薬剤一覧で確認してください。特にグリコピロレートと名称不明の吐き気止めは要確認です。", "mother": "母", "father": "父", "siblings": "きょうだい", "grandparents": "祖父母", "cancerHistory": "家族のがん歴", "occupation": "職業 / 役割", "school": "学校", "location": "所在地", "socialNotes": "その他の社会歴", "currentConcerns": "現在の症状・懸念", "vitals": "最近のバイタルサイン", "labs": "最近の検査結果", "providerNotes": "医療者メモ / フォローアップ", "footer": "個人用健康情報整理ツールです。緊急時は地域の救急サービスに連絡し、確認済みの薬剤一覧を提示してください。", "saved": "記録をこのブラウザに保存しました。", "resetDone": "記録を元の情報に戻しました。"}};
+const form = document.getElementById('emrForm');
+const storageKey = 'maryDaisyPersonalEMR';
+const originalData = Object.fromEntries(new FormData(form).entries());
+
+function applyLanguage(lang) {
+  document.documentElement.lang = lang;
+  const t = translations[lang] || translations.en;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (t[key]) el.textContent = t[key];
+  });
+  localStorage.setItem('maryDaisyEMRLanguage', lang);
+}
+
+function saveRecord() {
+  const data = Object.fromEntries(new FormData(form).entries());
+  localStorage.setItem(storageKey, JSON.stringify(data));
+  const lang = document.getElementById('language').value;
+  document.getElementById('status').textContent = translations[lang].saved;
+}
+
+function loadRecord() {
+  const saved = localStorage.getItem(storageKey);
+  if (!saved) return;
+  const data = JSON.parse(saved);
+  Object.entries(data).forEach(([name,value]) => {
+    const field = form.elements[name];
+    if (field) field.value = value;
+  });
+}
+
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(x => x.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.target).classList.add('active');
+  });
+});
+
+document.getElementById('language').addEventListener('change', e => applyLanguage(e.target.value));
+document.getElementById('saveBtn').addEventListener('click', saveRecord);
+document.getElementById('printBtn').addEventListener('click', () => window.print());
+document.getElementById('resetBtn').addEventListener('click', () => {
+  Object.entries(originalData).forEach(([name,value]) => {
+    if (form.elements[name]) form.elements[name].value = value;
+  });
+  localStorage.removeItem(storageKey);
+  const lang = document.getElementById('language').value;
+  document.getElementById('status').textContent = translations[lang].resetDone;
+});
+
+loadRecord();
+const savedLang = localStorage.getItem('maryDaisyEMRLanguage') || 'en';
+document.getElementById('language').value = savedLang;
+applyLanguage(savedLang);
+
+
+const root=document.documentElement;const themeDefaults={primary:'#6d5dfc',accent:'#f4b4c6',background:'#f6f4fb',surface:'#ffffff'};
+function shadeColor(hex,percent){const num=parseInt(hex.replace('#',''),16),amt=Math.round(2.55*percent),R=(num>>16)+amt,G=(num>>8&255)+amt,B=(num&255)+amt;return '#'+(0x1000000+(R<255?(R<1?0:R):255)*0x10000+(G<255?(G<1?0:G):255)*0x100+(B<255?(B<1?0:B):255)).toString(16).slice(1)}
+function applyTheme(t){root.style.setProperty('--primary',t.primary);root.style.setProperty('--primary-dark',shadeColor(t.primary,-18));root.style.setProperty('--accent',t.accent);root.style.setProperty('--background',t.background);root.style.setProperty('--surface',t.surface);primaryColor.value=t.primary;accentColor.value=t.accent;backgroundColor.value=t.background;surfaceColor.value=t.surface;localStorage.setItem('maryDaisyTheme',JSON.stringify(t))}
+themeFab.onclick=()=>customizer.classList.add('open');closeThemeBtn.onclick=()=>customizer.classList.remove('open');applyThemeBtn.onclick=()=>applyTheme({primary:primaryColor.value,accent:accentColor.value,background:backgroundColor.value,surface:surfaceColor.value});resetThemeBtn.onclick=()=>applyTheme(themeDefaults);darkModeBtn.onclick=()=>{document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');darkModeBtn.textContent=d?'Light Mode':'Dark Mode';localStorage.setItem('maryDaisyDarkMode',d?'1':'0')};const savedTheme=localStorage.getItem('maryDaisyTheme');if(savedTheme){try{applyTheme(JSON.parse(savedTheme))}catch(e){applyTheme(themeDefaults)}}else applyTheme(themeDefaults);if(localStorage.getItem('maryDaisyDarkMode')==='1'){document.body.classList.add('dark');darkModeBtn.textContent='Light Mode'}
+</script>
+</body>
+</html>
